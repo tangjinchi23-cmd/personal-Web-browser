@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "AI Browser Agent MVP",
+  "version": "0.1.0",
+  "description": "A minimal Chrome side panel extension for reading page context",
+  "permissions": ["sidePanel", "activeTab", "tabs", "storage"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "AI Browser Agent"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}

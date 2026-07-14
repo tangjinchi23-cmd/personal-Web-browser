@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Minimal Browser Plugin",
+  "version": "1.0.0",
+  "description": "A tiny browser extension popup demo",
+  "permissions": ["tabs"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "Minimal Browser Plugin",
+    "default_popup": "popup.html"
+  }
+}

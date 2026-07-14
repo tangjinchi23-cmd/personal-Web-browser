@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "AI Browser Agent MVP",
+  "version": "0.1.0",
+  "description": "Minimal side panel scaffold for an AI browser agent",
+  "permissions": ["sidePanel", "tabs", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "AI Browser Agent"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Browser Agent</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <h1>AI Browser Agent</h1>
+        <p>一个最小可运行的插件骨架</p>
+      </header>
+
+      <label for="taskInput">任务描述</label>
+      <textarea id="taskInput" rows="4">总结当前页面的主要内容</textarea>
+
+      <div class="actions">
+        <button id="startBtn">开始执行</button>
+        <button id="stopBtn" class="secondary">停止</button>
+      </div>
+
+      <section>
+        <h2>执行步骤</h2>
+        <ul id="stepList"></ul>
+      </section>
+
+      <section>
+        <h2>执行结果</h2>
+        <pre id="resultBox">等待任务...</pre>
+      </section>
+    </div>
+
+    <script src="sidepanel.js"></script>
+  </body>
+</html>
